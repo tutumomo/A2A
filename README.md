@@ -1,103 +1,131 @@
-![image info](images/A2A_banner.png)
+# Agent2Agent (A2A) Protocol
+
+Part of the <a href="https://aaif.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/aaif/AAIF_Primary_Logo_White.svg"><img src="docs/assets/aaif/AAIF_Primary_Logo_Black.svg" alt="Agentic AI Foundation" height="40" style="vertical-align: middle;"></picture></a>
+
+[![PyPI - Version](https://img.shields.io/pypi/v/a2a-sdk)](https://pypi.org/project/a2a-sdk)
 [![Apache License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+<a href="https://codewiki.google/github.com/a2aproject/a2a">
+  <img src="https://www.gstatic.com/_/boq-sdlc-agents-ui/_/r/Mvosg4klCA4.svg" alt="Ask Code Wiki" height="20">
+</a>
 
-**_An open protocol enabling communication and interoperability between opaque agentic applications._**
+<div style="text-align: left;">
+  <details>
+    <summary>🌐 Language</summary>
+    <div>
+      <div style="text-align: center;">
+        <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=a2aproject&project=A2A&lang=as">অসমীয়া</a>
+      </div>
+    </div>
+  </details>
+</div>
 
-<!-- TOC -->
+<!-- markdownlint-disable MD041 -->
+<div style="text-align: center;">
+  <div class="centered-logo-text-group">
+    <img src="docs/assets/a2a_logo/color/SVG/a2a_color.svg" alt="Agent2Agent Protocol Logo" width="100">
+    <h1>Agent2Agent (A2A) Protocol</h1>
+  </div>
+</div>
 
-- [Agent2Agent Protocol A2A](#agent2agent-protocol-a2a)
-    - [Getting Started](#getting-started)
-    - [Contributing](#contributing)
-    - [What's next](#whats-next)
-    - [About](#about)
+**An open protocol enabling communication and interoperability between opaque agentic applications.**
 
-<!-- /TOC -->
+The Agent2Agent (A2A) protocol addresses a critical challenge in the AI landscape: enabling gen AI agents, built on diverse frameworks by different companies running on separate servers, to communicate and collaborate effectively - as agents, not just as tools. A2A aims to provide a common language for agents, fostering a more interconnected, powerful, and innovative AI ecosystem.
 
-One of the biggest challenges in enterprise AI adoption is getting agents built on different frameworks and vendors to work together. That’s why we created an open *Agent2Agent (A2A) protocol*, a collaborative way to help agents across different ecosystems communicate with each other. Google is driving this open protocol initiative for the industry because we believe this protocol will be **critical to support multi-agent communication by giving your agents a common language – irrespective of the framework or vendor they are built on**. 
-With *A2A*, agents can show each other their capabilities and negotiate how they will interact with users (via text, forms, or bidirectional audio/video) – all while working securely together.
+With A2A, agents can:
 
-### **See A2A in Action**
+- Discover each other's capabilities.
+- Negotiate interaction modalities (text, forms, media).
+- Securely collaborate on long-running tasks.
+- Operate without exposing their internal state, memory, or tools.
 
-Watch [this demo video](https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/A2A_demo_v4.mp4) to see how A2A enables seamless communication between different agent frameworks.
+## DeepLearning.AI Course
 
-### Conceptual Overview
+[![A2A DeepLearning.AI](https://img.youtube.com/vi/4gYm0Rp7VHc/maxresdefault.jpg)](https://goo.gle/dlai-a2a)
 
-The Agent2Agent (A2A) protocol facilitates communication between independent AI agents. Here are the core concepts:
+Join this short course on [A2A: The Agent2Agent Protocol](https://goo.gle/dlai-a2a), built in partnership with Google Cloud and IBM Research, and taught by [Holt Skinner](https://github.com/holtskinner), [Ivan Nardini](https://github.com/inardini), and [Sandi Besen](https://github.com/sandijean90).
 
-*   **Agent Card:** A public metadata file (usually at `/.well-known/agent.json`) describing an agent's capabilities, skills, endpoint URL, and authentication requirements. Clients use this for discovery.
-*   **A2A Server:** An agent exposing an HTTP endpoint that implements the A2A protocol methods (defined in the [json specification](/specification)). It receives requests and manages task execution.
-*   **A2A Client:** An application or another agent that consumes A2A services. It sends requests (like `tasks/send`) to an A2A Server's URL.
-*   **Task:** The central unit of work. A client initiates a task by sending a message (`tasks/send` or `tasks/sendSubscribe`). Tasks have unique IDs and progress through states (`submitted`, `working`, `input-required`, `completed`, `failed`, `canceled`).
-*   **Message:** Represents communication turns between the client (`role: "user"`) and the agent (`role: "agent"`). Messages contain `Parts`.
-*   **Part:** The fundamental content unit within a `Message` or `Artifact`. Can be `TextPart`, `FilePart` (with inline bytes or a URI), or `DataPart` (for structured JSON, e.g., forms).
-*   **Artifact:** Represents outputs generated by the agent during a task (e.g., generated files, final structured data). Artifacts also contain `Parts`.
-*   **Streaming:** For long-running tasks, servers supporting the `streaming` capability can use `tasks/sendSubscribe`. The client receives Server-Sent Events (SSE) containing `TaskStatusUpdateEvent` or `TaskArtifactUpdateEvent` messages, providing real-time progress.
-*   **Push Notifications:** Servers supporting `pushNotifications` can proactively send task updates to a client-provided webhook URL, configured via `tasks/pushNotification/set`.
+**What you'll learn:**
 
-**Typical Flow:**
+- **Make agents A2A-compliant:** Expose agents built with frameworks like Google ADK, LangGraph, or BeeAI as A2A servers.
+- **Connect agents:** Create A2A clients from scratch or using integrations to connect to A2A-compliant agents.
+- **Orchestrate workflows:** Build sequential and hierarchical workflows of A2A-compliant agents.
+- **Multi-agent systems:** Build a healthcare multi-agent system using different frameworks and see how A2A enables collaboration.
+- **A2A and MCP:** Learn how A2A complements MCP by enabling agents to collaborate with each other.
 
-1.  **Discovery:** Client fetches the Agent Card from the server's well-known URL.
-2.  **Initiation:** Client sends a `tasks/send` or `tasks/sendSubscribe` request containing the initial user message and a unique Task ID.
-3.  **Processing:**
-    *   **(Streaming):** Server sends SSE events (status updates, artifacts) as the task progresses.
-    *   **(Non-Streaming):** Server processes the task synchronously and returns the final `Task` object in the response.
-4.  **Interaction (Optional):** If the task enters `input-required`, the client sends subsequent messages using the same Task ID via `tasks/send` or `tasks/sendSubscribe`.
-5.  **Completion:** The task eventually reaches a terminal state (`completed`, `failed`, `canceled`).
+## Why A2A?
 
-### **Getting Started**
+As AI agents become more prevalent, their ability to interoperate is crucial for building complex, multi-functional applications. A2A aims to:
 
-* 📚 Read the [technical documentation](https://google.github.io/A2A/#/documentation) to understand the capabilities
-* 📝 Review the [json specification](/specification) of the protocol structures
-* 🎬 Use our [samples](/samples) to see A2A in action
-    * Sample A2A Client/Server ([Python](/samples/python/common), [JS](/samples/js/src))
-    * [Multi-Agent Web App](/demo/README.md)
-    * CLI ([Python](/samples/python/hosts/cli/README.md), [JS](/samples/js/README.md))
-* 🤖 Use our [sample agents](/samples/python/agents/README.md) to see how to bring A2A to agent frameworks
-    * [Agent Development Kit (ADK)](/samples/python/agents/google_adk/README.md)
-    * [CrewAI](/samples/python/agents/crewai/README.md)
-    * [LangGraph](/samples/python/agents/langgraph/README.md)
-    * [Genkit](/samples/js/src/agents/README.md)
-    * [LlamaIndex](/samples/python/agents/llama_index_file_chat/README.md)
-    * [Marvin](/samples/python/agents/marvin/README.md)
-    * [Semantic Kernel](/samples/python/agents/semantickernel/README.md)
-* 📑 Review key topics to understand protocol details 
-    * [A2A and MCP](https://google.github.io/A2A/#/topics/a2a_and_mcp.md)
-    * [Agent Discovery](https://google.github.io/A2A/#/topics/agent_discovery.md)
-    * [Enterprise Ready](https://google.github.io/A2A/#/topics/enterprise_ready.md)
-    * [Push Notifications](https://google.github.io/A2A/#/topics/push_notifications.md) 
+- **Break Down Silos:** Connect agents across different ecosystems.
+- **Enable Complex Collaboration:** Allow specialized agents to work together on tasks that a single agent cannot handle alone.
+- **Promote Open Standards:** Foster a community-driven approach to agent communication, encouraging innovation and broad adoption.
+- **Preserve Opacity:** Allow agents to collaborate without needing to share internal memory, proprietary logic, or specific tool implementations, enhancing security and protecting intellectual property.
 
-### **Contributing**
+### Key Features
 
-We highly value community contributions and appreciate your interest in A2A Protocol! Here's how you can get involved:
-* Get Started? Please see our [contributing guide](CONTRIBUTING.md) to get started.
-* Have questions? Join our community in [GitHub discussions](https://github.com/google/A2A/discussions).
-* Want to help with protocol improvement feedback?  Dive into [GitHub issues](https://github.com/google/A2A/issues).
-* Private Feedback? Please use this [Google form](https://docs.google.com/forms/d/e/1FAIpQLScS23OMSKnVFmYeqS2dP7dxY3eTyT7lmtGLUa8OJZfP4RTijQ/viewform)
-* Existing Google cloud platform customer and want to join our partner program to contribute to A2A ecosystem? Please fill this [form](https://docs.google.com/forms/d/1VXYY1qBhUbRfY15Z5G_KPYoPC9d1LCrwde5ehjYKCZ8/preview)
+- **Standardized Communication:** JSON-RPC 2.0 over HTTP(S).
+- **Agent Discovery:** Via "Agent Cards" detailing capabilities and connection info.
+- **Flexible Interaction:** Supports synchronous request/response, streaming (SSE), and asynchronous push notifications.
+- **Rich Data Exchange:** Handles text, files, and structured JSON data.
+- **Enterprise-Ready:** Designed with security, authentication, and observability in mind.
 
-### **What's next**
+## Getting Started
 
-Future plans include improvements to the protocol itself and enhancements to the samples:
+- 📚 **Explore the Documentation:** Visit the [Agent2Agent Protocol Documentation Site](https://a2a-protocol.org) for a complete overview, the full protocol specification, tutorials, and guides.
+- 📝 **View the Specification:** [A2A Protocol Specification](https://a2a-protocol.org/latest/specification/)
+- Use the SDKs:
+    - [🐍 A2A Python SDK](https://github.com/a2aproject/a2a-python) `pip install a2a-sdk`
+    - [🐿️ A2A Go SDK](https://github.com/a2aproject/a2a-go) `go get github.com/a2aproject/a2a-go`
+    - [🧑‍💻 A2A JS SDK](https://github.com/a2aproject/a2a-js) `npm install @a2a-js/sdk`
+    - [☕️ A2A Java SDK](https://github.com/a2aproject/a2a-java) using maven
+    - [🔷 A2A .NET SDK](https://github.com/a2aproject/a2a-dotnet) using [NuGet](https://www.nuget.org/packages/A2A) `dotnet add package A2A`
+    - [🦀 A2A Rust SDK](https://github.com/a2aproject/a2a-rs) `cargo add a2a-lf`
+- 🎬 Use our [samples](https://github.com/a2aproject/a2a-samples) to see A2A in action
 
-**Protocol Enhancements:**
+## Contributing
 
-*   **Agent Discovery:**
-    *   Formalize inclusion of authorization schemes and optional credentials directly within the `AgentCard`.
-*   **Agent Collaboration:**
-    *   Investigate a `QuerySkill()` method for dynamically checking unsupported or unanticipated skills.
-*   **Task Lifecycle & UX:**
-    *   Support for dynamic UX negotiation *within* a task (e.g., agent adding audio/video mid-conversation).
-*   **Client Methods & Transport:**
-    *   Explore extending support to client-initiated methods (beyond task management).
-    *   Improvements to streaming reliability and push notification mechanisms.
+We welcome community contributions to enhance and evolve the A2A protocol!
 
-**Sample & Documentation Enhancements:**
+- **Questions & Discussions:** Join our [GitHub Discussions](https://github.com/a2aproject/A2A/discussions) or the [A2A Discord server](https://discord.gg/a2aprotocol).
+- **Issues & Feedback:** Report issues or suggest improvements via [GitHub Issues](https://github.com/a2aproject/A2A/issues).
+- **Contribution Guide:** See our [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute.
+- **Private Feedback:** Use this [Google Form](https://goo.gle/a2a-feedback).
+- **Partner Program:** Google Cloud customers can join our partner program via this [form](https://goo.gle/a2a-partner).
 
-*   Simplify "Hello World" examples.
-*   Include additional examples of agents integrated with different frameworks or showcasing specific A2A features.
-*   Provide more comprehensive documentation for the common client/server libraries.
-*   Generate human-readable HTML documentation from the JSON Schema.
+## What's next
 
-### **About**
+### Protocol Enhancements
 
-A2A Protocol is an open source project run by Google LLC, under [Apache License](LICENSE) and open to contributions from the entire community.
+- **Agent Discovery:**
+    - Formalize inclusion of authorization schemes and optional credentials directly within the `AgentCard`.
+- **Agent Collaboration:**
+    - Investigate a `QuerySkill()` method for dynamically checking unsupported or unanticipated skills.
+- **Task Lifecycle & UX:**
+    - Support for dynamic UX negotiation _within_ a task (e.g., agent adding audio/video mid-conversation).
+- **Client Methods & Transport:**
+    - Explore extending support to client-initiated methods (beyond task management).
+    - Improvements to streaming reliability and push notification mechanisms.
+
+## About
+
+The A2A Protocol is an open source project under the Linux Foundation, contributed by Google. It is licensed under the [Apache License 2.0](LICENSE) and is open to contributions from the community.
